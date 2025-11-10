@@ -1,0 +1,114 @@
+# depslib dependency file v1.0
+1654211814 source:c:\users\mohei\desktop\proj draft 4\patient.cpp
+	<iostream>
+	<string>
+	<cmath>
+	"patient.h"
+
+1654211822 c:\users\mohei\desktop\proj draft 4\patient.h
+	<iostream>
+	<string>
+	<cmath>
+
+1654116387 source:c:\users\mohei\desktop\proj draft 4\staff.cpp
+	"staff.h"
+	<iostream>
+	<string>
+	<cmath>
+
+1654117137 c:\users\mohei\desktop\proj draft 4\staff.h
+	<iostream>
+	<string>
+	<cmath>
+
+1654210247 source:c:\users\mohei\desktop\proj draft 4\doctors.cpp
+	"doctors.h"
+	<iostream>
+	<string>
+	<cmath>
+	"staff.h"
+
+1654210460 c:\users\mohei\desktop\proj draft 4\doctors.h
+	<iostream>
+	<string>
+	<cmath>
+	"staff.h"
+	"patient.h"
+
+1654517819 source:c:\users\mohei\desktop\proj draft 4\nurse.cpp
+	"nurse.h"
+	<iostream>
+	<string>
+	<cmath>
+	"staff.h"
+
+1654514281 c:\users\mohei\desktop\proj draft 4\nurse.h
+	"staff.h"
+	"rooms.h"
+	<iostream>
+	<string>
+	<cmath>
+
+1654543707 source:c:\users\mohei\desktop\proj draft 4\department.cpp
+	"department.h"
+	<iostream>
+	<string>
+	<cmath>
+
+1654208045 c:\users\mohei\desktop\proj draft 4\department.h
+	<iostream>
+	<string>
+	<cmath>
+	"doctors.h"
+	"nurse.h"
+
+1654117574 source:c:\users\mohei\desktop\proj draft 4\receptionist.cpp
+	"receptionist.h"
+	<iostream>
+	<string>
+	<cmath>
+	"staff.h"
+
+1654117574 c:\users\mohei\desktop\proj draft 4\receptionist.h
+	<iostream>
+	<string>
+	<cmath>
+	"staff.h"
+
+1654216053 source:c:\users\mohei\desktop\proj draft 4\bills.cpp
+	"bills.h"
+	<iostream>
+	<string>
+	<cmath>
+	"patient.h"
+
+1654301895 c:\users\mohei\desktop\proj draft 4\bills.h
+	<iostream>
+	<string>
+	<cmath>
+	"patient.h"
+
+1654118132 source:c:\users\mohei\desktop\proj draft 4\rooms.cpp
+	"rooms.h"
+	<iostream>
+	<string>
+	<cmath>
+
+1654120479 c:\users\mohei\desktop\proj draft 4\rooms.h
+	<iostream>
+	<string>
+	<cmath>
+
+1654543715 source:c:\users\mohei\desktop\proj draft 4\main.cpp
+	<iostream>
+	<string>
+	<cmath>
+	"patient.h"
+	"staff.h"
+	"department.h"
+	"receptionist.h"
+	"bills.h"
+	"doctors.h"
+	"rooms.h"
+	"nurse.h"
+

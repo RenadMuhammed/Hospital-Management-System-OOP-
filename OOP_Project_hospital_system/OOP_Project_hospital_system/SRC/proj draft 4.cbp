@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="proj draft 4" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/proj draft 4" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+					<Add directory="./" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/proj draft 4" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+					<Add directory="./" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-fexceptions" />
+		</Compiler>
+		<Unit filename="bills.cpp" />
+		<Unit filename="bills.h" />
+		<Unit filename="department.cpp" />
+		<Unit filename="department.h" />
+		<Unit filename="doctors.cpp" />
+		<Unit filename="doctors.h" />
+		<Unit filename="main.cpp" />
+		<Unit filename="nurse.cpp" />
+		<Unit filename="nurse.h" />
+		<Unit filename="patient.cpp" />
+		<Unit filename="patient.h" />
+		<Unit filename="receptionist.cpp" />
+		<Unit filename="receptionist.h" />
+		<Unit filename="rooms.cpp" />
+		<Unit filename="rooms.h" />
+		<Unit filename="staff.cpp" />
+		<Unit filename="staff.h" />
+		<Extensions />
+	</Project>
+</CodeBlocks_project_file>
